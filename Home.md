@@ -1,5 +1,5 @@
 
-I have manually analyzed a few words of interest (including dignitas, honor, potior, populus romanus, libertas, virtus, and re publica) in Caesar's _Commentarii de Bello Civili_, and I have noted their recurring occurrence (and co-occurrence) in this google doc:
+I have manually analyzed a few words of interest (including dignitas, honor, potior, populus romanus, libertas, virtus, and re publica) in Caesar's _Commentarii de Bello Civili_, and I have noted their occurrences (and co-occurrences) in this google doc:
 
 https://docs.google.com/document/d/12uS0cwzsTatgHJGB-mDDjFeVO2hwX-ZTgurcTcjRksk/edit?usp=sharing
 
