@@ -11,7 +11,7 @@ Note the trend of exponential decay:
 
 https://docs.google.com/document/d/1da1PGMRwMzQCbLhucaJGps0MtoclYQDCUQEqm6qr7AQ/edit?usp=sharing
 
-This graph gives quantifiable evidence of Tacitus' influence on Ammianus, who has long considered been considered Tactitus' intellectual heir, as Tacitus' _Annales_ and Ammianus' _Res Gestae a Fine Corneli Taciti: Liber XIV - XXXI_ both contain a very similar percentage of unique strings (25.99% and 25.98%, respectively) .
+This graph gives quantifiable evidence of Tacitus' influence on Ammianus, who has long considered been considered Tactitus' intellectual heir, as Tacitus' _Annales_ and Ammianus' _Res Gestae a Fine Corneli Taciti: Liber XIV - XXXI_ both contain a very similar percentage of unique strings (25.99% and 25.98%, respectively).
 
 On this same graph, Apuleius' _Metamorphoses _ emerges as an outlier with regard to its percentage of unique strings. Given Apuleius' idiosyncratic vocabulary, this result does not confound expectations.
 
