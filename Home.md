@@ -17,4 +17,4 @@ This graph also suggests quantifiable evidence of Tacitus' stylistic influence o
 
 On this same graph, Apuleius' _Metamorphoses_ emerges as an outlier with regard to its percentage of unique strings. Given Apuleius' expansive, idiosyncratic vocabulary, this result does not confound expectations.
 
-Since I do not yet have enough data to see if Caesar's _Commentarii de Bello Civili_ is an outlier (in terms of its percentage of unique strings compared to its total number of strings), I hope to flesh out this graph by analyzing more texts. 
+Since I do not yet have enough data to see if Caesar's _Commentarii de Bello Civili_ is an outlier (in terms of its percentage of unique strings compared to its total number of strings), I hope to flesh out my graph by analyzing more texts.
