@@ -3,7 +3,7 @@ I began by manually analyzing a few words of interest in Caesar's _Commentarii d
 
 https://docs.google.com/document/d/12uS0cwzsTatgHJGB-mDDjFeVO2hwX-ZTgurcTcjRksk/edit?usp=sharing
 
-I look forward to further (and more objectively) analyzing the relationships between these words with topic modelling.
+I look forward to further (and more objectively) analyzing the relationships between these words by examining the embedded word vectors.
 
 In addition to the Latin Library _Commentarii de Bello Civili_ (1914 Loeb) and the Tesserae _Commentarii de Bello Civili_, I have also cleaned and analyzed 15 other Latin texts from the Latin Library with my word frequency program (cf. folder 17_Clean_Texts). I have graphed a comparison of these texts' total number of strings with the texts' percentage of unique strings. The following google doc also includes the number of strings, the number of unique strings, and the percentage of unique strings found in each of the 17 texts. 
 
