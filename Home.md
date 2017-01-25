@@ -30,7 +30,7 @@ https://docs.google.com/document/d/1da1PGMRwMzQCbLhucaJGps0MtoclYQDCUQEqm6qr7AQ/
 
  This graph also suggests quantifiable evidence of Tacitus' stylistic influence on Ammianus, whom experts have long considered Tactitus' intellectual heir, as Tacitus' Annales and Ammianus' Res Gestae a Fine Corneli Taciti: Liber XIV - XXXI both contain a very similar percentage of unique strings (25.99% and 25.98%, respectively).
 
-   On this same graph, Apuleius' Metamorphoses emerges as an outlier with regard to its percentage of unique strings. Given Apuleius' expansive, idiosyncratic vocabulary, this result does not confound expectations.
+   On this same graph, Apuleius' _Metamorphoses_ emerges as an outlier with regard to its percentage of unique strings. Given Apuleius' expansive, idiosyncratic vocabulary, this result does not confound expectations.
 
  Since I do not yet have enough data to see if Caesar's _Commentarii de Bello Civili_ is an outlier (in terms of its percentage of unique strings compared to its total number of strings). If I had more time, I would flesh out my graph by analyzing more texts. Then, I would add in a logarithmic trend line.
 
